@@ -14,6 +14,7 @@ Mechatronics engineer, flight systems builder (UAV/FPV, ArduPilot, INAV), and pu
   * [`GNOME_Image_Renamer`](https://github.com/NicoleXeon/GNOME_Image_Renamer) — Lightweight batch metadata and image renaming tool.
 * **Hardware & Avionics:**
   * Custom 3D parametric enclosures, light-isolation matrix grids, and structural designs ([Thingiverse: 7391918](https://www.thingiverse.com/thing:7391918)).
+  * A nice, minimalistic and cheap speaker for LMS, out of a cheap Maxim IC, a pair of 40-den pantyhose and a pillow ([Thingiverse: 7404600](https://www.thingiverse.com/thing:7404600)).
   * Long-range autonomous fixed-wing and multirotor UAV flight control stacks.
 
 ---
