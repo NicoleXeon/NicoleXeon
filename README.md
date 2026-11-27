@@ -7,7 +7,7 @@ Mechatronics engineer, flight systems builder (UAV/FPV, ArduPilot, INAV), and pu
 
 -   **Android & Browser Engineering:**
     
-    -   [`Gemnium`](https://github.com/NicoleXeon/Gemnium)](https://github.com/NicoleXeon/Gemnium) — De-Googled, zero-telemetry Chromium build for Android with native desktop extension support enabled on phone viewports.
+    -   [`Gemnium`](https://github.com/NicoleXeon/Gemnium) — De-Googled, zero-telemetry Chromium build for Android with native desktop extension support enabled on phone viewports.
         
 -   **WLED & Audio DSP:**
     
