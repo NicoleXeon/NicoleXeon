@@ -1,10 +1,10 @@
 ### Hi, I'm Nicole 👋
 
-Systems Architect, embedded/hardware tinkerer, and Commercial Pilot (CPL/IR, fATPL).
+Systems Architect, embedded/hardware tinkerer, and Commercial Pilot (CPL/IR, fATPL) flying full size fixed wing aircraft and designing, building, and flying UAVs.
 
 With an MSc in Mechatronics and 15+ years designing mission-critical Linux infrastructure and distributed clusters, I spend my days keeping large-scale systems alive and my nights designing custom UAV avionics, maintaining a de-Googled Android browser, and ripping proprietary dropshipper firmware off cheap hardware.
 
-I am committed to **open-source software, repairable hardware, and digital sovereignty**—no telemetry, no mandatory cloud tethers, and no proprietary black boxes where clean, self-hosted code belongs.
+I am committed to **open-source software, repairable hardware, and digital sovereignty**: no telemetry, no mandatory cloud tethers, and no proprietary black boxes where clean, self-hosted code belongs.
 
 #### 🛠️ What I Build
 
